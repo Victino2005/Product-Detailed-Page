@@ -113,7 +113,7 @@ h2 {
 /* Product image section */
 .hero-image {
   width: 100%;
-  height: 500px;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
 }
 
@@ -127,8 +127,8 @@ h2 {
 }
 
 .product-gallery img {
-  height: 50px;
-  width: 50px;
+  width: 100%;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
 }
 
@@ -355,7 +355,7 @@ hr {
 
 .other-products img {
   width: 100%;
-  height: 250px;
+  aspect-ratio: 4 / 4;
   object-fit: cover;
 }
 
@@ -402,7 +402,7 @@ hr {
 /* suggested-products section */
 .suggested-products img{
    width: 100%;
-   height: 200px;
+   aspect-ratio: 1 / 1;
    object-fit: cover;
 }
 
